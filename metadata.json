@@ -1,0 +1,7 @@
+{
+  "name": "Copy of CuanTracker AI",
+  "description": "A high-performance personal finance tracker with AI-powered quick entry, dashboard visualizations, and easy export functionality. Designed to work seamlessly on Android and iOS as a web app.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
